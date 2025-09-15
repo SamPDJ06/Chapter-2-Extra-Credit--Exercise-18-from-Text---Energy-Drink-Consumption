@@ -6,7 +6,10 @@ using namespace std;
 
 int main()
 {
-    const int NUM_SURVEYED = 16500;
+    int NUM_SURVEYED;
+    cout << "Enter the number of people surveyed: ";
+    cin >> NUM_SURVEYED;
+    cout << "The number of people surveyed is " << NUM_SURVEYED << endl;
 
     float percent_1_or_more = .15,
           percent_pref_citrus = .58,
